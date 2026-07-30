@@ -1,0 +1,45 @@
+{
+  "name": "hardhat-semantic-events",
+  "version": "0.1.0",
+  "description": "Hardhat 3 plugin: capture and decode logs into a canonical semantic-events JSON grain",
+  "license": "MIT",
+  "type": "module",
+  "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": "./dist/src/index.js"
+  },
+  "keywords": [
+    "ethereum",
+    "hardhat",
+    "hardhat3",
+    "hardhat-plugin",
+    "events",
+    "logs"
+  ],
+  "scripts": {
+    "build": "tsc --build .",
+    "clean": "rimraf dist",
+    "pretest": "pnpm build",
+    "test": "node --import tsx/esm --test \"test/*.ts\""
+  },
+  "files": [
+    "dist/src/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "dependencies": {
+    "ethers": "^6.15.0"
+  },
+  "devDependencies": {
+    "@tsconfig/node22": "^22.0.2",
+    "@types/node": "^22.11.0",
+    "hardhat": "^3.4.0",
+    "rimraf": "^5.0.5",
+    "tsx": "^4.19.3",
+    "typescript": "~5.8.0"
+  },
+  "peerDependencies": {
+    "hardhat": "^3.4.0"
+  }
+}

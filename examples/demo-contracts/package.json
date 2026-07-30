@@ -1,0 +1,25 @@
+{
+  "name": "demo-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --build",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:plugins": "node --import tsx/esm --test test/*.ts",
+    "export:all": "hardhat semantic-events export && hardhat fixture-replay export && hardhat network-profiler export"
+  },
+  "devDependencies": {
+    "@tsconfig/node22": "^22.0.2",
+    "@types/node": "^22.11.0",
+    "ethers": "^6.15.0",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.4.0",
+    "hardhat-fixture-replay": "workspace:*",
+    "hardhat-network-profiler": "workspace:*",
+    "hardhat-semantic-events": "workspace:*",
+    "tsx": "^4.19.3",
+    "typescript": "~5.8.0"
+  }
+}

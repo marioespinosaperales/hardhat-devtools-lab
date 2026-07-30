@@ -1,0 +1,19 @@
+{
+  "name": "hardhat-devtools-lab",
+  "private": true,
+  "description": "Hardhat 3 DevTools lab: semantic events, fixture replay, network profiler (Nomic-aligned)",
+  "scripts": {
+    "build": "pnpm --filter \"./packages/*\" build",
+    "clean": "pnpm --recursive clean",
+    "test": "pnpm --filter \"./packages/*\" test",
+    "demo:compile": "pnpm --filter demo-contracts compile",
+    "demo:test": "pnpm --filter demo-contracts test"
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@10.34.5"
+}
